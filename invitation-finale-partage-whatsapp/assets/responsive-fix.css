@@ -1,0 +1,106 @@
+/* Responsive corrections layered over the original deployed design. */
+html, body { max-width: 100%; overflow-x: hidden; }
+img, svg, video { max-width: 100%; }
+
+@media (width <= 900px) {
+  .navbar { width: calc(100% - 24px); top: 10px; }
+  .mobile-menu { overflow-y: auto; overscroll-behavior: contain; }
+  .date-section, .story-section { background-attachment: scroll; }
+  .date-section { grid-template-columns: minmax(0, 1fr); gap: 54px; }
+  .date-section > *, .story-section > * { min-width: 0; }
+  .agenda-card { width: min(100%, 560px); margin-inline: auto; }
+}
+
+@media (width <= 600px) {
+  .navbar { width: calc(100% - 20px); height: 54px; padding-inline: 14px; gap: 10px; }
+  .brand { flex-shrink: 0; font-size: 18px; }
+  .nav-actions { gap: 8px; }
+  .music-button { width: 36px; min-width: 36px; height: 36px; justify-content: center; padding: 0; }
+  .music-button span { display: none; }
+  .menu-button { width: 36px; height: 36px; display: grid; place-items: center; }
+  .mobile-menu { padding: 24px 20px 36px; }
+  .mobile-menu > p { margin: 52px 0 22px; }
+  .mobile-menu nav button { min-height: 54px; padding-block: 10px; font-size: clamp(24px, 8vw, 31px); }
+
+  .door-copy { width: calc(100% - 32px); max-width: 390px; padding: 18px 17px; transform: translateY(-4vh); }
+  .door-quote { font-size: clamp(19px, 6vw, 25px); line-height: 1.22; }
+  .door-cta { max-width: 100%; padding: 9px 14px; letter-spacing: .14em; }
+  .couple-caption { bottom: max(18px, 3.5vh); padding-inline: 16px; }
+  .couple-caption h2 { font-size: clamp(27px, 9vw, 38px); }
+  .couple-quote { max-width: 330px; font-size: 11px; line-height: 1.45; }
+  .couple-enter-button { margin-top: 10px; }
+
+  .hero { min-height: 100svh; }
+  .hero__content { width: calc(100% - 28px); padding-top: clamp(92px, 15vh, 120px); }
+  .hero__content .eyebrow { margin-bottom: 22px; }
+  .hero__content h2 { max-width: 100%; font-size: clamp(43px, 13.5vw, 58px); line-height: .9; }
+  .hero__content h2 span { display: block; max-width: 100%; }
+  .hero__invitation { max-width: 310px; margin: 22px auto; padding-inline: 8px; font-size: 12px; line-height: 1.65; }
+  .hero__meta { gap: 7px; }
+  .hero__meta span { font-size: 8px; letter-spacing: .11em; }
+  .hero__meta strong { padding-inline: 8px; font-size: 15px; }
+  .scroll-cue { bottom: 12px; }
+
+  .section { padding: 72px 18px; }
+  .gallery-section { padding-inline: 12px; }
+  .gallery-coverflow { gap: 20px; }
+  .coverflow-stage { height: min(122vw, 450px); max-height: 66vh; }
+  .coverflow-card { width: min(76vw, 295px); height: min(108vw, 410px); border-radius: 20px; }
+  .coverflow-controls { width: min(100%, 370px); justify-content: space-between; gap: 7px; padding: 7px 8px; }
+  .coverflow-pill-info { min-width: 0; flex: 1; gap: 8px; }
+  .coverflow-pill-info img { width: 32px; height: 32px; }
+  .coverflow-pill-info strong { font-size: 11px; }
+  .coverflow-pill-info span { font-size: 8px; letter-spacing: .09em; }
+  .coverflow-nav { flex: 0 0 34px; width: 34px; height: 34px; }
+  .coverflow-dots { gap: 5px; }
+
+  .date-section { padding: 72px 16px; gap: 42px; }
+  .date-copy h2, .story-copy h2 { font-size: clamp(39px, 12vw, 53px); }
+  .date-copy h2 br, .story-copy h2 br { display: none; }
+  .outline-button, .light-button { width: 100%; justify-content: center; }
+  .agenda-card { width: 100%; border-radius: 21px; padding: 24px 14px; }
+  .agenda-card::before { width: 130px; height: 130px; }
+  .agenda-header { gap: 8px; }
+  .agenda-week, .agenda-days { width: 100%; }
+  .agenda-days { row-gap: 4px; }
+  .agenda-days > * { min-width: 0; font-size: 10px; }
+  .agenda-footer { gap: 9px; }
+
+  .place-section { min-height: auto; padding: 72px 16px; background-attachment: scroll; }
+  .place-card { width: 100%; padding: 50px 18px 38px; border-radius: 18px; }
+  .place-card h2 { font-size: clamp(39px, 13vw, 55px); overflow-wrap: anywhere; }
+  .place-card > p:not(.eyebrow) { letter-spacing: .13em; }
+
+  .story-section { padding-inline: 20px; }
+  .story-image { width: 100%; height: min(118vw, 510px); }
+  .story-copy blockquote { padding-left: 17px; font-size: 17px; }
+
+  .signature-section { padding: 88px 18px; background-attachment: scroll; }
+  .signature-section h2 { font-size: clamp(40px, 12.5vw, 58px); line-height: .92; }
+  .signature-phrase { font-size: 20px; }
+  footer { padding: 28px 18px; }
+  .lightbox { padding: 16px; }
+  .lightbox img { width: auto; max-width: 94vw; max-height: 72svh; }
+}
+
+@media (width <= 380px) {
+  .eyebrow { font-size: 9px; letter-spacing: .2em; }
+  .hero__content h2 { font-size: 42px; }
+  .hero__meta strong { padding-inline: 6px; font-size: 14px; }
+  .coverflow-card { width: 78vw; }
+  .coverflow-pill-info img, .coverflow-pill-info span { display: none; }
+  .agenda-card { padding-inline: 10px; }
+  .door-copy { width: calc(100% - 22px); }
+}
+
+@media (height <= 700px) and (width <= 600px) {
+  .door-copy { padding-block: 14px; transform: translateY(-2vh); }
+  .door-quote { font-size: 19px; }
+  .door-cta { margin-top: 10px; }
+  .couple-caption { bottom: 12px; }
+  .couple-quote { margin-top: 4px; }
+  .hero__content { padding-top: 82px; }
+  .hero__content .eyebrow { margin-bottom: 12px; }
+  .hero__invitation { margin-block: 14px; line-height: 1.45; }
+  .scroll-cue { display: none; }
+}
